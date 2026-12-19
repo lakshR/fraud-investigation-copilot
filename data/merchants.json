@@ -1,0 +1,114 @@
+{
+ "M-H01": {
+  "category": "digital_goods",
+  "chargeback_rate": 0.0923,
+  "merchant_id": "M-H01",
+  "name": "GiftCards Online 1",
+  "risk_score": 85
+ },
+ "M-H02": {
+  "category": "digital_goods",
+  "chargeback_rate": 0.0916,
+  "merchant_id": "M-H02",
+  "name": "GiftCards Online 2",
+  "risk_score": 87
+ },
+ "M-H03": {
+  "category": "digital_goods",
+  "chargeback_rate": 0.1524,
+  "merchant_id": "M-H03",
+  "name": "GiftCards Online 3",
+  "risk_score": 86
+ },
+ "M-H04": {
+  "category": "digital_goods",
+  "chargeback_rate": 0.1676,
+  "merchant_id": "M-H04",
+  "name": "GiftCards Online 4",
+  "risk_score": 76
+ },
+ "M-L01": {
+  "category": "grocery",
+  "chargeback_rate": 0.0012,
+  "merchant_id": "M-L01",
+  "name": "Everyday Store 1",
+  "risk_score": 25
+ },
+ "M-L02": {
+  "category": "fuel",
+  "chargeback_rate": 0.003,
+  "merchant_id": "M-L02",
+  "name": "Everyday Store 2",
+  "risk_score": 13
+ },
+ "M-L03": {
+  "category": "grocery",
+  "chargeback_rate": 0.0071,
+  "merchant_id": "M-L03",
+  "name": "Everyday Store 3",
+  "risk_score": 28
+ },
+ "M-L04": {
+  "category": "grocery",
+  "chargeback_rate": 0.0063,
+  "merchant_id": "M-L04",
+  "name": "Everyday Store 4",
+  "risk_score": 22
+ },
+ "M-L05": {
+  "category": "grocery",
+  "chargeback_rate": 0.0018,
+  "merchant_id": "M-L05",
+  "name": "Everyday Store 5",
+  "risk_score": 6
+ },
+ "M-L06": {
+  "category": "grocery",
+  "chargeback_rate": 0.0061,
+  "merchant_id": "M-L06",
+  "name": "Everyday Store 6",
+  "risk_score": 12
+ },
+ "M-L07": {
+  "category": "dining",
+  "chargeback_rate": 0.003,
+  "merchant_id": "M-L07",
+  "name": "Everyday Store 7",
+  "risk_score": 27
+ },
+ "M-L08": {
+  "category": "transit",
+  "chargeback_rate": 0.0083,
+  "merchant_id": "M-L08",
+  "name": "Everyday Store 8",
+  "risk_score": 23
+ },
+ "M-M01": {
+  "category": "ecommerce",
+  "chargeback_rate": 0.0352,
+  "merchant_id": "M-M01",
+  "name": "Marketplace 1",
+  "risk_score": 42
+ },
+ "M-M02": {
+  "category": "ecommerce",
+  "chargeback_rate": 0.034,
+  "merchant_id": "M-M02",
+  "name": "Marketplace 2",
+  "risk_score": 47
+ },
+ "M-M03": {
+  "category": "ecommerce",
+  "chargeback_rate": 0.0256,
+  "merchant_id": "M-M03",
+  "name": "Marketplace 3",
+  "risk_score": 52
+ },
+ "M-M04": {
+  "category": "ecommerce",
+  "chargeback_rate": 0.0391,
+  "merchant_id": "M-M04",
+  "name": "Marketplace 4",
+  "risk_score": 48
+ }
+}

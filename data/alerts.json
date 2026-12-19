@@ -1,0 +1,386 @@
+[
+ {
+  "alert_id": "ALR-001",
+  "amount": 235.79,
+  "customer_id": "C-1001",
+  "priority": "standard",
+  "rule_triggered": "amount_anomaly",
+  "txn_id": "T-001"
+ },
+ {
+  "alert_id": "ALR-002",
+  "amount": 82.6,
+  "customer_id": "C-1002",
+  "priority": "standard",
+  "rule_triggered": "amount_anomaly",
+  "txn_id": "T-002"
+ },
+ {
+  "alert_id": "ALR-003",
+  "amount": 75.66,
+  "customer_id": "C-1003",
+  "priority": "standard",
+  "rule_triggered": "amount_anomaly",
+  "txn_id": "T-003"
+ },
+ {
+  "alert_id": "ALR-004",
+  "amount": 106.56,
+  "customer_id": "C-1004",
+  "priority": "standard",
+  "rule_triggered": "amount_anomaly",
+  "txn_id": "T-004"
+ },
+ {
+  "alert_id": "ALR-005",
+  "amount": 58.96,
+  "customer_id": "C-1005",
+  "priority": "standard",
+  "rule_triggered": "amount_anomaly",
+  "txn_id": "T-005"
+ },
+ {
+  "alert_id": "ALR-006",
+  "amount": 165.08,
+  "customer_id": "C-1006",
+  "priority": "standard",
+  "rule_triggered": "amount_anomaly",
+  "txn_id": "T-006"
+ },
+ {
+  "alert_id": "ALR-007",
+  "amount": 176.41,
+  "customer_id": "C-1007",
+  "priority": "standard",
+  "rule_triggered": "amount_anomaly",
+  "txn_id": "T-007"
+ },
+ {
+  "alert_id": "ALR-008",
+  "amount": 57.41,
+  "customer_id": "C-1008",
+  "priority": "standard",
+  "rule_triggered": "amount_anomaly",
+  "txn_id": "T-008"
+ },
+ {
+  "alert_id": "ALR-009",
+  "amount": 326.97,
+  "customer_id": "C-1009",
+  "priority": "standard",
+  "rule_triggered": "geo_mismatch",
+  "txn_id": "T-009"
+ },
+ {
+  "alert_id": "ALR-010",
+  "amount": 458.11,
+  "customer_id": "C-1010",
+  "priority": "standard",
+  "rule_triggered": "geo_mismatch",
+  "txn_id": "T-010"
+ },
+ {
+  "alert_id": "ALR-011",
+  "amount": 158.52,
+  "customer_id": "C-1011",
+  "priority": "standard",
+  "rule_triggered": "geo_mismatch",
+  "txn_id": "T-011"
+ },
+ {
+  "alert_id": "ALR-012",
+  "amount": 351.83,
+  "customer_id": "C-1012",
+  "priority": "standard",
+  "rule_triggered": "geo_mismatch",
+  "txn_id": "T-012"
+ },
+ {
+  "alert_id": "ALR-013",
+  "amount": 130.02,
+  "customer_id": "C-1013",
+  "priority": "standard",
+  "rule_triggered": "new_device",
+  "txn_id": "T-013"
+ },
+ {
+  "alert_id": "ALR-014",
+  "amount": 94.8,
+  "customer_id": "C-1014",
+  "priority": "standard",
+  "rule_triggered": "new_device",
+  "txn_id": "T-014"
+ },
+ {
+  "alert_id": "ALR-015",
+  "amount": 52.44,
+  "customer_id": "C-1015",
+  "priority": "standard",
+  "rule_triggered": "new_device",
+  "txn_id": "T-015"
+ },
+ {
+  "alert_id": "ALR-016",
+  "amount": 86.34,
+  "customer_id": "C-1016",
+  "priority": "standard",
+  "rule_triggered": "new_device",
+  "txn_id": "T-016"
+ },
+ {
+  "alert_id": "ALR-017",
+  "amount": 127.03,
+  "customer_id": "C-1017",
+  "priority": "standard",
+  "rule_triggered": "new_device",
+  "txn_id": "T-017"
+ },
+ {
+  "alert_id": "ALR-018",
+  "amount": 159.27,
+  "customer_id": "C-1018",
+  "priority": "standard",
+  "rule_triggered": "new_device",
+  "txn_id": "T-018"
+ },
+ {
+  "alert_id": "ALR-019",
+  "amount": 111.4,
+  "customer_id": "C-1019",
+  "priority": "standard",
+  "rule_triggered": "new_device",
+  "txn_id": "T-019"
+ },
+ {
+  "alert_id": "ALR-020",
+  "amount": 356.39,
+  "customer_id": "C-1020",
+  "priority": "standard",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-020"
+ },
+ {
+  "alert_id": "ALR-021",
+  "amount": 820.16,
+  "customer_id": "C-1021",
+  "priority": "standard",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-021"
+ },
+ {
+  "alert_id": "ALR-022",
+  "amount": 837.48,
+  "customer_id": "C-1022",
+  "priority": "standard",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-022"
+ },
+ {
+  "alert_id": "ALR-023",
+  "amount": 990.42,
+  "customer_id": "C-1023",
+  "priority": "standard",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-023"
+ },
+ {
+  "alert_id": "ALR-024",
+  "amount": 1943.07,
+  "customer_id": "C-1024",
+  "priority": "high",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-024"
+ },
+ {
+  "alert_id": "ALR-025",
+  "amount": 2035.79,
+  "customer_id": "C-1025",
+  "priority": "high",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-025"
+ },
+ {
+  "alert_id": "ALR-026",
+  "amount": 5.28,
+  "customer_id": "C-1026",
+  "priority": "standard",
+  "rule_triggered": "velocity",
+  "txn_id": "T-026"
+ },
+ {
+  "alert_id": "ALR-027",
+  "amount": 4.91,
+  "customer_id": "C-1027",
+  "priority": "standard",
+  "rule_triggered": "velocity",
+  "txn_id": "T-027"
+ },
+ {
+  "alert_id": "ALR-028",
+  "amount": 3.2,
+  "customer_id": "C-1028",
+  "priority": "standard",
+  "rule_triggered": "velocity",
+  "txn_id": "T-028"
+ },
+ {
+  "alert_id": "ALR-029",
+  "amount": 3.29,
+  "customer_id": "C-1029",
+  "priority": "standard",
+  "rule_triggered": "velocity",
+  "txn_id": "T-029"
+ },
+ {
+  "alert_id": "ALR-030",
+  "amount": 430.32,
+  "customer_id": "C-1030",
+  "priority": "standard",
+  "rule_triggered": "amount_anomaly",
+  "txn_id": "T-030"
+ },
+ {
+  "alert_id": "ALR-031",
+  "amount": 736.56,
+  "customer_id": "C-1031",
+  "priority": "standard",
+  "rule_triggered": "amount_anomaly",
+  "txn_id": "T-031"
+ },
+ {
+  "alert_id": "ALR-032",
+  "amount": 329.45,
+  "customer_id": "C-1032",
+  "priority": "standard",
+  "rule_triggered": "amount_anomaly",
+  "txn_id": "T-032"
+ },
+ {
+  "alert_id": "ALR-033",
+  "amount": 789.2,
+  "customer_id": "C-1033",
+  "priority": "standard",
+  "rule_triggered": "amount_anomaly",
+  "txn_id": "T-033"
+ },
+ {
+  "alert_id": "ALR-034",
+  "amount": 585.81,
+  "customer_id": "C-1034",
+  "priority": "standard",
+  "rule_triggered": "amount_anomaly",
+  "txn_id": "T-034"
+ },
+ {
+  "alert_id": "ALR-035",
+  "amount": 1454.48,
+  "customer_id": "C-1035",
+  "priority": "high",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-035"
+ },
+ {
+  "alert_id": "ALR-036",
+  "amount": 805.44,
+  "customer_id": "C-1036",
+  "priority": "standard",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-036"
+ },
+ {
+  "alert_id": "ALR-037",
+  "amount": 904.0,
+  "customer_id": "C-1037",
+  "priority": "standard",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-037"
+ },
+ {
+  "alert_id": "ALR-038",
+  "amount": 1114.16,
+  "customer_id": "C-1038",
+  "priority": "high",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-038"
+ },
+ {
+  "alert_id": "ALR-039",
+  "amount": 157.84,
+  "customer_id": "C-1039",
+  "priority": "standard",
+  "rule_triggered": "new_device",
+  "txn_id": "T-039"
+ },
+ {
+  "alert_id": "ALR-040",
+  "amount": 68.12,
+  "customer_id": "C-1040",
+  "priority": "standard",
+  "rule_triggered": "new_device",
+  "txn_id": "T-040"
+ },
+ {
+  "alert_id": "ALR-041",
+  "amount": 70.55,
+  "customer_id": "C-1041",
+  "priority": "standard",
+  "rule_triggered": "new_device",
+  "txn_id": "T-041"
+ },
+ {
+  "alert_id": "ALR-042",
+  "amount": 409.64,
+  "customer_id": "C-1042",
+  "priority": "standard",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-042"
+ },
+ {
+  "alert_id": "ALR-043",
+  "amount": 1330.35,
+  "customer_id": "C-1043",
+  "priority": "high",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-043"
+ },
+ {
+  "alert_id": "ALR-044",
+  "amount": 623.14,
+  "customer_id": "C-1044",
+  "priority": "standard",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-044"
+ },
+ {
+  "alert_id": "ALR-045",
+  "amount": 1352.16,
+  "customer_id": "C-1045",
+  "priority": "high",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-045"
+ },
+ {
+  "alert_id": "ALR-046",
+  "amount": 1618.92,
+  "customer_id": "C-1046",
+  "priority": "high",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-046"
+ },
+ {
+  "alert_id": "ALR-047",
+  "amount": 1616.85,
+  "customer_id": "C-1047",
+  "priority": "high",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-047"
+ },
+ {
+  "alert_id": "ALR-048",
+  "amount": 1119.42,
+  "customer_id": "C-1048",
+  "priority": "high",
+  "rule_triggered": "high_risk_merchant",
+  "txn_id": "T-048"
+ }
+]

@@ -1,0 +1,482 @@
+{
+ "D-C-1001-1": {
+  "device_id": "D-C-1001-1",
+  "emulator": false,
+  "first_seen_days": 180,
+  "linked_accounts": 1
+ },
+ "D-C-1002-1": {
+  "device_id": "D-C-1002-1",
+  "emulator": false,
+  "first_seen_days": 266,
+  "linked_accounts": 1
+ },
+ "D-C-1003-1": {
+  "device_id": "D-C-1003-1",
+  "emulator": false,
+  "first_seen_days": 324,
+  "linked_accounts": 1
+ },
+ "D-C-1004-1": {
+  "device_id": "D-C-1004-1",
+  "emulator": false,
+  "first_seen_days": 758,
+  "linked_accounts": 1
+ },
+ "D-C-1005-1": {
+  "device_id": "D-C-1005-1",
+  "emulator": false,
+  "first_seen_days": 212,
+  "linked_accounts": 1
+ },
+ "D-C-1006-1": {
+  "device_id": "D-C-1006-1",
+  "emulator": false,
+  "first_seen_days": 798,
+  "linked_accounts": 1
+ },
+ "D-C-1007-1": {
+  "device_id": "D-C-1007-1",
+  "emulator": false,
+  "first_seen_days": 723,
+  "linked_accounts": 1
+ },
+ "D-C-1008-1": {
+  "device_id": "D-C-1008-1",
+  "emulator": false,
+  "first_seen_days": 414,
+  "linked_accounts": 1
+ },
+ "D-C-1009-1": {
+  "device_id": "D-C-1009-1",
+  "emulator": false,
+  "first_seen_days": 269,
+  "linked_accounts": 1
+ },
+ "D-C-1010-1": {
+  "device_id": "D-C-1010-1",
+  "emulator": false,
+  "first_seen_days": 548,
+  "linked_accounts": 1
+ },
+ "D-C-1011-1": {
+  "device_id": "D-C-1011-1",
+  "emulator": false,
+  "first_seen_days": 438,
+  "linked_accounts": 1
+ },
+ "D-C-1012-1": {
+  "device_id": "D-C-1012-1",
+  "emulator": false,
+  "first_seen_days": 690,
+  "linked_accounts": 1
+ },
+ "D-C-1013-1": {
+  "device_id": "D-C-1013-1",
+  "emulator": false,
+  "first_seen_days": 162,
+  "linked_accounts": 1
+ },
+ "D-C-1013-NEW": {
+  "device_id": "D-C-1013-NEW",
+  "emulator": false,
+  "first_seen_days": 2,
+  "linked_accounts": 1
+ },
+ "D-C-1014-1": {
+  "device_id": "D-C-1014-1",
+  "emulator": false,
+  "first_seen_days": 200,
+  "linked_accounts": 1
+ },
+ "D-C-1014-NEW": {
+  "device_id": "D-C-1014-NEW",
+  "emulator": false,
+  "first_seen_days": 2,
+  "linked_accounts": 1
+ },
+ "D-C-1015-1": {
+  "device_id": "D-C-1015-1",
+  "emulator": false,
+  "first_seen_days": 592,
+  "linked_accounts": 1
+ },
+ "D-C-1015-NEW": {
+  "device_id": "D-C-1015-NEW",
+  "emulator": false,
+  "first_seen_days": 2,
+  "linked_accounts": 1
+ },
+ "D-C-1016-1": {
+  "device_id": "D-C-1016-1",
+  "emulator": false,
+  "first_seen_days": 777,
+  "linked_accounts": 1
+ },
+ "D-C-1016-NEW": {
+  "device_id": "D-C-1016-NEW",
+  "emulator": false,
+  "first_seen_days": 2,
+  "linked_accounts": 1
+ },
+ "D-C-1017-1": {
+  "device_id": "D-C-1017-1",
+  "emulator": false,
+  "first_seen_days": 261,
+  "linked_accounts": 1
+ },
+ "D-C-1017-NEW": {
+  "device_id": "D-C-1017-NEW",
+  "emulator": false,
+  "first_seen_days": 2,
+  "linked_accounts": 1
+ },
+ "D-C-1018-1": {
+  "device_id": "D-C-1018-1",
+  "emulator": false,
+  "first_seen_days": 513,
+  "linked_accounts": 1
+ },
+ "D-C-1018-NEW": {
+  "device_id": "D-C-1018-NEW",
+  "emulator": false,
+  "first_seen_days": 2,
+  "linked_accounts": 1
+ },
+ "D-C-1019-1": {
+  "device_id": "D-C-1019-1",
+  "emulator": false,
+  "first_seen_days": 635,
+  "linked_accounts": 1
+ },
+ "D-C-1019-NEW": {
+  "device_id": "D-C-1019-NEW",
+  "emulator": false,
+  "first_seen_days": 2,
+  "linked_accounts": 1
+ },
+ "D-C-1020-1": {
+  "device_id": "D-C-1020-1",
+  "emulator": false,
+  "first_seen_days": 202,
+  "linked_accounts": 1
+ },
+ "D-C-1020-NEW": {
+  "device_id": "D-C-1020-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 5
+ },
+ "D-C-1021-1": {
+  "device_id": "D-C-1021-1",
+  "emulator": false,
+  "first_seen_days": 656,
+  "linked_accounts": 1
+ },
+ "D-C-1021-NEW": {
+  "device_id": "D-C-1021-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 3
+ },
+ "D-C-1022-1": {
+  "device_id": "D-C-1022-1",
+  "emulator": false,
+  "first_seen_days": 834,
+  "linked_accounts": 1
+ },
+ "D-C-1022-NEW": {
+  "device_id": "D-C-1022-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 6
+ },
+ "D-C-1023-1": {
+  "device_id": "D-C-1023-1",
+  "emulator": false,
+  "first_seen_days": 752,
+  "linked_accounts": 1
+ },
+ "D-C-1023-NEW": {
+  "device_id": "D-C-1023-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 8
+ },
+ "D-C-1024-1": {
+  "device_id": "D-C-1024-1",
+  "emulator": false,
+  "first_seen_days": 251,
+  "linked_accounts": 1
+ },
+ "D-C-1024-NEW": {
+  "device_id": "D-C-1024-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 7
+ },
+ "D-C-1025-1": {
+  "device_id": "D-C-1025-1",
+  "emulator": false,
+  "first_seen_days": 266,
+  "linked_accounts": 1
+ },
+ "D-C-1025-NEW": {
+  "device_id": "D-C-1025-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 8
+ },
+ "D-C-1026-1": {
+  "device_id": "D-C-1026-1",
+  "emulator": false,
+  "first_seen_days": 491,
+  "linked_accounts": 1
+ },
+ "D-C-1027-1": {
+  "device_id": "D-C-1027-1",
+  "emulator": false,
+  "first_seen_days": 509,
+  "linked_accounts": 1
+ },
+ "D-C-1028-1": {
+  "device_id": "D-C-1028-1",
+  "emulator": false,
+  "first_seen_days": 803,
+  "linked_accounts": 1
+ },
+ "D-C-1029-1": {
+  "device_id": "D-C-1029-1",
+  "emulator": false,
+  "first_seen_days": 730,
+  "linked_accounts": 1
+ },
+ "D-C-1030-1": {
+  "device_id": "D-C-1030-1",
+  "emulator": false,
+  "first_seen_days": 195,
+  "linked_accounts": 1
+ },
+ "D-C-1030-NEW": {
+  "device_id": "D-C-1030-NEW",
+  "emulator": false,
+  "first_seen_days": 2,
+  "linked_accounts": 1
+ },
+ "D-C-1031-1": {
+  "device_id": "D-C-1031-1",
+  "emulator": false,
+  "first_seen_days": 566,
+  "linked_accounts": 1
+ },
+ "D-C-1031-NEW": {
+  "device_id": "D-C-1031-NEW",
+  "emulator": false,
+  "first_seen_days": 2,
+  "linked_accounts": 1
+ },
+ "D-C-1032-1": {
+  "device_id": "D-C-1032-1",
+  "emulator": false,
+  "first_seen_days": 575,
+  "linked_accounts": 1
+ },
+ "D-C-1032-NEW": {
+  "device_id": "D-C-1032-NEW",
+  "emulator": false,
+  "first_seen_days": 2,
+  "linked_accounts": 1
+ },
+ "D-C-1033-1": {
+  "device_id": "D-C-1033-1",
+  "emulator": false,
+  "first_seen_days": 709,
+  "linked_accounts": 1
+ },
+ "D-C-1033-NEW": {
+  "device_id": "D-C-1033-NEW",
+  "emulator": false,
+  "first_seen_days": 2,
+  "linked_accounts": 1
+ },
+ "D-C-1034-1": {
+  "device_id": "D-C-1034-1",
+  "emulator": false,
+  "first_seen_days": 752,
+  "linked_accounts": 1
+ },
+ "D-C-1034-NEW": {
+  "device_id": "D-C-1034-NEW",
+  "emulator": false,
+  "first_seen_days": 2,
+  "linked_accounts": 1
+ },
+ "D-C-1035-1": {
+  "device_id": "D-C-1035-1",
+  "emulator": false,
+  "first_seen_days": 241,
+  "linked_accounts": 1
+ },
+ "D-C-1035-NEW": {
+  "device_id": "D-C-1035-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 5
+ },
+ "D-C-1036-1": {
+  "device_id": "D-C-1036-1",
+  "emulator": false,
+  "first_seen_days": 530,
+  "linked_accounts": 1
+ },
+ "D-C-1036-NEW": {
+  "device_id": "D-C-1036-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 5
+ },
+ "D-C-1037-1": {
+  "device_id": "D-C-1037-1",
+  "emulator": false,
+  "first_seen_days": 546,
+  "linked_accounts": 1
+ },
+ "D-C-1037-NEW": {
+  "device_id": "D-C-1037-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 5
+ },
+ "D-C-1038-1": {
+  "device_id": "D-C-1038-1",
+  "emulator": false,
+  "first_seen_days": 572,
+  "linked_accounts": 1
+ },
+ "D-C-1038-NEW": {
+  "device_id": "D-C-1038-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 5
+ },
+ "D-C-1039-1": {
+  "device_id": "D-C-1039-1",
+  "emulator": false,
+  "first_seen_days": 358,
+  "linked_accounts": 1
+ },
+ "D-C-1039-NEW": {
+  "device_id": "D-C-1039-NEW",
+  "emulator": false,
+  "first_seen_days": 2,
+  "linked_accounts": 1
+ },
+ "D-C-1040-1": {
+  "device_id": "D-C-1040-1",
+  "emulator": false,
+  "first_seen_days": 899,
+  "linked_accounts": 1
+ },
+ "D-C-1040-NEW": {
+  "device_id": "D-C-1040-NEW",
+  "emulator": false,
+  "first_seen_days": 2,
+  "linked_accounts": 1
+ },
+ "D-C-1041-1": {
+  "device_id": "D-C-1041-1",
+  "emulator": false,
+  "first_seen_days": 785,
+  "linked_accounts": 1
+ },
+ "D-C-1041-NEW": {
+  "device_id": "D-C-1041-NEW",
+  "emulator": false,
+  "first_seen_days": 2,
+  "linked_accounts": 1
+ },
+ "D-C-1042-1": {
+  "device_id": "D-C-1042-1",
+  "emulator": false,
+  "first_seen_days": 896,
+  "linked_accounts": 1
+ },
+ "D-C-1042-NEW": {
+  "device_id": "D-C-1042-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 4
+ },
+ "D-C-1043-1": {
+  "device_id": "D-C-1043-1",
+  "emulator": false,
+  "first_seen_days": 177,
+  "linked_accounts": 1
+ },
+ "D-C-1043-NEW": {
+  "device_id": "D-C-1043-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 4
+ },
+ "D-C-1044-1": {
+  "device_id": "D-C-1044-1",
+  "emulator": false,
+  "first_seen_days": 777,
+  "linked_accounts": 1
+ },
+ "D-C-1044-NEW": {
+  "device_id": "D-C-1044-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 4
+ },
+ "D-C-1045-1": {
+  "device_id": "D-C-1045-1",
+  "emulator": false,
+  "first_seen_days": 280,
+  "linked_accounts": 1
+ },
+ "D-C-1045-NEW": {
+  "device_id": "D-C-1045-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 5
+ },
+ "D-C-1046-1": {
+  "device_id": "D-C-1046-1",
+  "emulator": false,
+  "first_seen_days": 868,
+  "linked_accounts": 1
+ },
+ "D-C-1046-NEW": {
+  "device_id": "D-C-1046-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 5
+ },
+ "D-C-1047-1": {
+  "device_id": "D-C-1047-1",
+  "emulator": false,
+  "first_seen_days": 669,
+  "linked_accounts": 1
+ },
+ "D-C-1047-NEW": {
+  "device_id": "D-C-1047-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 5
+ },
+ "D-C-1048-1": {
+  "device_id": "D-C-1048-1",
+  "emulator": false,
+  "first_seen_days": 807,
+  "linked_accounts": 1
+ },
+ "D-C-1048-NEW": {
+  "device_id": "D-C-1048-NEW",
+  "emulator": true,
+  "first_seen_days": 2,
+  "linked_accounts": 5
+ }
+}

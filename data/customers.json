@@ -1,0 +1,639 @@
+{
+ "C-1001": {
+  "account_age_days": 1670,
+  "address": "1 Synthetic Street",
+  "avg_amount": 195.43,
+  "customer_id": "C-1001",
+  "email": "user1@example.test",
+  "home_country": "US",
+  "known_device_ids": [
+   "D-C-1001-1"
+  ],
+  "name": "Test Person 1",
+  "phone": "+1-555-1001"
+ },
+ "C-1002": {
+  "account_age_days": 1614,
+  "address": "2 Synthetic Street",
+  "avg_amount": 107.08,
+  "customer_id": "C-1002",
+  "email": "user2@example.test",
+  "home_country": "DE",
+  "known_device_ids": [
+   "D-C-1002-1"
+  ],
+  "name": "Test Person 2",
+  "phone": "+1-555-1002"
+ },
+ "C-1003": {
+  "account_age_days": 2401,
+  "address": "3 Synthetic Street",
+  "avg_amount": 75.89,
+  "customer_id": "C-1003",
+  "email": "user3@example.test",
+  "home_country": "IN",
+  "known_device_ids": [
+   "D-C-1003-1"
+  ],
+  "name": "Test Person 3",
+  "phone": "+1-555-1003"
+ },
+ "C-1004": {
+  "account_age_days": 1740,
+  "address": "4 Synthetic Street",
+  "avg_amount": 141.42,
+  "customer_id": "C-1004",
+  "email": "user4@example.test",
+  "home_country": "GB",
+  "known_device_ids": [
+   "D-C-1004-1"
+  ],
+  "name": "Test Person 4",
+  "phone": "+1-555-1004"
+ },
+ "C-1005": {
+  "account_age_days": 312,
+  "address": "5 Synthetic Street",
+  "avg_amount": 45.45,
+  "customer_id": "C-1005",
+  "email": "user5@example.test",
+  "home_country": "IN",
+  "known_device_ids": [
+   "D-C-1005-1"
+  ],
+  "name": "Test Person 5",
+  "phone": "+1-555-1005"
+ },
+ "C-1006": {
+  "account_age_days": 589,
+  "address": "6 Synthetic Street",
+  "avg_amount": 145.65,
+  "customer_id": "C-1006",
+  "email": "user6@example.test",
+  "home_country": "US",
+  "known_device_ids": [
+   "D-C-1006-1"
+  ],
+  "name": "Test Person 6",
+  "phone": "+1-555-1006"
+ },
+ "C-1007": {
+  "account_age_days": 2199,
+  "address": "7 Synthetic Street",
+  "avg_amount": 173.08,
+  "customer_id": "C-1007",
+  "email": "user7@example.test",
+  "home_country": "DE",
+  "known_device_ids": [
+   "D-C-1007-1"
+  ],
+  "name": "Test Person 7",
+  "phone": "+1-555-1007"
+ },
+ "C-1008": {
+  "account_age_days": 1606,
+  "address": "8 Synthetic Street",
+  "avg_amount": 49.02,
+  "customer_id": "C-1008",
+  "email": "user8@example.test",
+  "home_country": "US",
+  "known_device_ids": [
+   "D-C-1008-1"
+  ],
+  "name": "Test Person 8",
+  "phone": "+1-555-1008"
+ },
+ "C-1009": {
+  "account_age_days": 2371,
+  "address": "9 Synthetic Street",
+  "avg_amount": 142.16,
+  "customer_id": "C-1009",
+  "email": "user9@example.test",
+  "home_country": "GB",
+  "known_device_ids": [
+   "D-C-1009-1"
+  ],
+  "name": "Test Person 9",
+  "phone": "+1-555-1009"
+ },
+ "C-1010": {
+  "account_age_days": 1649,
+  "address": "10 Synthetic Street",
+  "avg_amount": 199.18,
+  "customer_id": "C-1010",
+  "email": "user10@example.test",
+  "home_country": "IN",
+  "known_device_ids": [
+   "D-C-1010-1"
+  ],
+  "name": "Test Person 10",
+  "phone": "+1-555-1010"
+ },
+ "C-1011": {
+  "account_age_days": 248,
+  "address": "11 Synthetic Street",
+  "avg_amount": 68.92,
+  "customer_id": "C-1011",
+  "email": "user11@example.test",
+  "home_country": "US",
+  "known_device_ids": [
+   "D-C-1011-1"
+  ],
+  "name": "Test Person 11",
+  "phone": "+1-555-1011"
+ },
+ "C-1012": {
+  "account_age_days": 2458,
+  "address": "12 Synthetic Street",
+  "avg_amount": 152.97,
+  "customer_id": "C-1012",
+  "email": "user12@example.test",
+  "home_country": "GB",
+  "known_device_ids": [
+   "D-C-1012-1"
+  ],
+  "name": "Test Person 12",
+  "phone": "+1-555-1012"
+ },
+ "C-1013": {
+  "account_age_days": 523,
+  "address": "13 Synthetic Street",
+  "avg_amount": 144.47,
+  "customer_id": "C-1013",
+  "email": "user13@example.test",
+  "home_country": "US",
+  "known_device_ids": [
+   "D-C-1013-1"
+  ],
+  "name": "Test Person 13",
+  "phone": "+1-555-1013"
+ },
+ "C-1014": {
+  "account_age_days": 2374,
+  "address": "14 Synthetic Street",
+  "avg_amount": 105.33,
+  "customer_id": "C-1014",
+  "email": "user14@example.test",
+  "home_country": "US",
+  "known_device_ids": [
+   "D-C-1014-1"
+  ],
+  "name": "Test Person 14",
+  "phone": "+1-555-1014"
+ },
+ "C-1015": {
+  "account_age_days": 2109,
+  "address": "15 Synthetic Street",
+  "avg_amount": 58.27,
+  "customer_id": "C-1015",
+  "email": "user15@example.test",
+  "home_country": "GB",
+  "known_device_ids": [
+   "D-C-1015-1"
+  ],
+  "name": "Test Person 15",
+  "phone": "+1-555-1015"
+ },
+ "C-1016": {
+  "account_age_days": 2396,
+  "address": "16 Synthetic Street",
+  "avg_amount": 78.49,
+  "customer_id": "C-1016",
+  "email": "user16@example.test",
+  "home_country": "IN",
+  "known_device_ids": [
+   "D-C-1016-1"
+  ],
+  "name": "Test Person 16",
+  "phone": "+1-555-1016"
+ },
+ "C-1017": {
+  "account_age_days": 2295,
+  "address": "17 Synthetic Street",
+  "avg_amount": 115.48,
+  "customer_id": "C-1017",
+  "email": "user17@example.test",
+  "home_country": "IN",
+  "known_device_ids": [
+   "D-C-1017-1"
+  ],
+  "name": "Test Person 17",
+  "phone": "+1-555-1017"
+ },
+ "C-1018": {
+  "account_age_days": 1083,
+  "address": "18 Synthetic Street",
+  "avg_amount": 144.79,
+  "customer_id": "C-1018",
+  "email": "user18@example.test",
+  "home_country": "US",
+  "known_device_ids": [
+   "D-C-1018-1"
+  ],
+  "name": "Test Person 18",
+  "phone": "+1-555-1018"
+ },
+ "C-1019": {
+  "account_age_days": 2435,
+  "address": "19 Synthetic Street",
+  "avg_amount": 101.27,
+  "customer_id": "C-1019",
+  "email": "user19@example.test",
+  "home_country": "US",
+  "known_device_ids": [
+   "D-C-1019-1"
+  ],
+  "name": "Test Person 19",
+  "phone": "+1-555-1019"
+ },
+ "C-1020": {
+  "account_age_days": 2426,
+  "address": "20 Synthetic Street",
+  "avg_amount": 31.58,
+  "customer_id": "C-1020",
+  "email": "user20@example.test",
+  "home_country": "US",
+  "known_device_ids": [
+   "D-C-1020-1"
+  ],
+  "name": "Test Person 20",
+  "phone": "+1-555-1020"
+ },
+ "C-1021": {
+  "account_age_days": 1914,
+  "address": "21 Synthetic Street",
+  "avg_amount": 78.45,
+  "customer_id": "C-1021",
+  "email": "user21@example.test",
+  "home_country": "DE",
+  "known_device_ids": [
+   "D-C-1021-1"
+  ],
+  "name": "Test Person 21",
+  "phone": "+1-555-1021"
+ },
+ "C-1022": {
+  "account_age_days": 982,
+  "address": "22 Synthetic Street",
+  "avg_amount": 76.3,
+  "customer_id": "C-1022",
+  "email": "user22@example.test",
+  "home_country": "GB",
+  "known_device_ids": [
+   "D-C-1022-1"
+  ],
+  "name": "Test Person 22",
+  "phone": "+1-555-1022"
+ },
+ "C-1023": {
+  "account_age_days": 655,
+  "address": "23 Synthetic Street",
+  "avg_amount": 86.7,
+  "customer_id": "C-1023",
+  "email": "user23@example.test",
+  "home_country": "US",
+  "known_device_ids": [
+   "D-C-1023-1"
+  ],
+  "name": "Test Person 23",
+  "phone": "+1-555-1023"
+ },
+ "C-1024": {
+  "account_age_days": 2383,
+  "address": "24 Synthetic Street",
+  "avg_amount": 171.88,
+  "customer_id": "C-1024",
+  "email": "user24@example.test",
+  "home_country": "US",
+  "known_device_ids": [
+   "D-C-1024-1"
+  ],
+  "name": "Test Person 24",
+  "phone": "+1-555-1024"
+ },
+ "C-1025": {
+  "account_age_days": 1089,
+  "address": "25 Synthetic Street",
+  "avg_amount": 187.38,
+  "customer_id": "C-1025",
+  "email": "user25@example.test",
+  "home_country": "GB",
+  "known_device_ids": [
+   "D-C-1025-1"
+  ],
+  "name": "Test Person 25",
+  "phone": "+1-555-1025"
+ },
+ "C-1026": {
+  "account_age_days": 562,
+  "address": "26 Synthetic Street",
+  "avg_amount": 57.06,
+  "customer_id": "C-1026",
+  "email": "user26@example.test",
+  "home_country": "DE",
+  "known_device_ids": [
+   "D-C-1026-1"
+  ],
+  "name": "Test Person 26",
+  "phone": "+1-555-1026"
+ },
+ "C-1027": {
+  "account_age_days": 2206,
+  "address": "27 Synthetic Street",
+  "avg_amount": 89.69,
+  "customer_id": "C-1027",
+  "email": "user27@example.test",
+  "home_country": "DE",
+  "known_device_ids": [
+   "D-C-1027-1"
+  ],
+  "name": "Test Person 27",
+  "phone": "+1-555-1027"
+ },
+ "C-1028": {
+  "account_age_days": 2325,
+  "address": "28 Synthetic Street",
+  "avg_amount": 30.29,
+  "customer_id": "C-1028",
+  "email": "user28@example.test",
+  "home_country": "IN",
+  "known_device_ids": [
+   "D-C-1028-1"
+  ],
+  "name": "Test Person 28",
+  "phone": "+1-555-1028"
+ },
+ "C-1029": {
+  "account_age_days": 832,
+  "address": "29 Synthetic Street",
+  "avg_amount": 145.14,
+  "customer_id": "C-1029",
+  "email": "user29@example.test",
+  "home_country": "IN",
+  "known_device_ids": [
+   "D-C-1029-1"
+  ],
+  "name": "Test Person 29",
+  "phone": "+1-555-1029"
+ },
+ "C-1030": {
+  "account_age_days": 1492,
+  "address": "30 Synthetic Street",
+  "avg_amount": 78.24,
+  "customer_id": "C-1030",
+  "email": "user30@example.test",
+  "home_country": "US",
+  "known_device_ids": [
+   "D-C-1030-1"
+  ],
+  "name": "Test Person 30",
+  "phone": "+1-555-1030"
+ },
+ "C-1031": {
+  "account_age_days": 418,
+  "address": "31 Synthetic Street",
+  "avg_amount": 133.92,
+  "customer_id": "C-1031",
+  "email": "user31@example.test",
+  "home_country": "IN",
+  "known_device_ids": [
+   "D-C-1031-1"
+  ],
+  "name": "Test Person 31",
+  "phone": "+1-555-1031"
+ },
+ "C-1032": {
+  "account_age_days": 2241,
+  "address": "32 Synthetic Street",
+  "avg_amount": 59.9,
+  "customer_id": "C-1032",
+  "email": "user32@example.test",
+  "home_country": "GB",
+  "known_device_ids": [
+   "D-C-1032-1"
+  ],
+  "name": "Test Person 32",
+  "phone": "+1-555-1032"
+ },
+ "C-1033": {
+  "account_age_days": 2409,
+  "address": "33 Synthetic Street",
+  "avg_amount": 143.49,
+  "customer_id": "C-1033",
+  "email": "user33@example.test",
+  "home_country": "IN",
+  "known_device_ids": [
+   "D-C-1033-1"
+  ],
+  "name": "Test Person 33",
+  "phone": "+1-555-1033"
+ },
+ "C-1034": {
+  "account_age_days": 1132,
+  "address": "34 Synthetic Street",
+  "avg_amount": 106.51,
+  "customer_id": "C-1034",
+  "email": "user34@example.test",
+  "home_country": "IN",
+  "known_device_ids": [
+   "D-C-1034-1"
+  ],
+  "name": "Test Person 34",
+  "phone": "+1-555-1034"
+ },
+ "C-1035": {
+  "account_age_days": 450,
+  "address": "35 Synthetic Street",
+  "avg_amount": 181.81,
+  "customer_id": "C-1035",
+  "email": "user35@example.test",
+  "home_country": "DE",
+  "known_device_ids": [
+   "D-C-1035-1"
+  ],
+  "name": "Test Person 35",
+  "phone": "+1-555-1035"
+ },
+ "C-1036": {
+  "account_age_days": 967,
+  "address": "36 Synthetic Street",
+  "avg_amount": 100.68,
+  "customer_id": "C-1036",
+  "email": "user36@example.test",
+  "home_country": "IN",
+  "known_device_ids": [
+   "D-C-1036-1"
+  ],
+  "name": "Test Person 36",
+  "phone": "+1-555-1036"
+ },
+ "C-1037": {
+  "account_age_days": 1237,
+  "address": "37 Synthetic Street",
+  "avg_amount": 113.0,
+  "customer_id": "C-1037",
+  "email": "user37@example.test",
+  "home_country": "GB",
+  "known_device_ids": [
+   "D-C-1037-1"
+  ],
+  "name": "Test Person 37",
+  "phone": "+1-555-1037"
+ },
+ "C-1038": {
+  "account_age_days": 675,
+  "address": "38 Synthetic Street",
+  "avg_amount": 139.27,
+  "customer_id": "C-1038",
+  "email": "user38@example.test",
+  "home_country": "US",
+  "known_device_ids": [
+   "D-C-1038-1"
+  ],
+  "name": "Test Person 38",
+  "phone": "+1-555-1038"
+ },
+ "C-1039": {
+  "account_age_days": 1846,
+  "address": "39 Synthetic Street",
+  "avg_amount": 157.84,
+  "customer_id": "C-1039",
+  "email": "user39@example.test",
+  "home_country": "DE",
+  "known_device_ids": [
+   "D-C-1039-1"
+  ],
+  "name": "Test Person 39",
+  "phone": "+1-555-1039"
+ },
+ "C-1040": {
+  "account_age_days": 401,
+  "address": "40 Synthetic Street",
+  "avg_amount": 68.12,
+  "customer_id": "C-1040",
+  "email": "user40@example.test",
+  "home_country": "DE",
+  "known_device_ids": [
+   "D-C-1040-1"
+  ],
+  "name": "Test Person 40",
+  "phone": "+1-555-1040"
+ },
+ "C-1041": {
+  "account_age_days": 2059,
+  "address": "41 Synthetic Street",
+  "avg_amount": 70.55,
+  "customer_id": "C-1041",
+  "email": "user41@example.test",
+  "home_country": "GB",
+  "known_device_ids": [
+   "D-C-1041-1"
+  ],
+  "name": "Test Person 41",
+  "phone": "+1-555-1041"
+ },
+ "C-1042": {
+  "account_age_days": 589,
+  "address": "42 Synthetic Street",
+  "avg_amount": 58.52,
+  "customer_id": "C-1042",
+  "email": "user42@example.test",
+  "home_country": "DE",
+  "known_device_ids": [
+   "D-C-1042-1"
+  ],
+  "name": "Test Person 42",
+  "phone": "+1-555-1042"
+ },
+ "C-1043": {
+  "account_age_days": 932,
+  "address": "43 Synthetic Street",
+  "avg_amount": 190.05,
+  "customer_id": "C-1043",
+  "email": "user43@example.test",
+  "home_country": "IN",
+  "known_device_ids": [
+   "D-C-1043-1"
+  ],
+  "name": "Test Person 43",
+  "phone": "+1-555-1043"
+ },
+ "C-1044": {
+  "account_age_days": 1874,
+  "address": "44 Synthetic Street",
+  "avg_amount": 89.02,
+  "customer_id": "C-1044",
+  "email": "user44@example.test",
+  "home_country": "US",
+  "known_device_ids": [
+   "D-C-1044-1"
+  ],
+  "name": "Test Person 44",
+  "phone": "+1-555-1044"
+ },
+ "C-1045": {
+  "account_age_days": 1903,
+  "address": "45 Synthetic Street",
+  "avg_amount": 150.24,
+  "customer_id": "C-1045",
+  "email": "user45@example.test",
+  "home_country": "IN",
+  "known_device_ids": [
+   "D-C-1045-1"
+  ],
+  "name": "Test Person 45",
+  "phone": "+1-555-1045"
+ },
+ "C-1046": {
+  "account_age_days": 1118,
+  "address": "46 Synthetic Street",
+  "avg_amount": 179.88,
+  "customer_id": "C-1046",
+  "email": "user46@example.test",
+  "home_country": "DE",
+  "known_device_ids": [
+   "D-C-1046-1"
+  ],
+  "name": "Test Person 46",
+  "phone": "+1-555-1046"
+ },
+ "C-1047": {
+  "account_age_days": 1251,
+  "address": "47 Synthetic Street",
+  "avg_amount": 179.65,
+  "customer_id": "C-1047",
+  "email": "user47@example.test",
+  "home_country": "DE",
+  "known_device_ids": [
+   "D-C-1047-1"
+  ],
+  "name": "Test Person 47",
+  "phone": "+1-555-1047"
+ },
+ "C-1048": {
+  "account_age_days": 1104,
+  "address": "48 Synthetic Street",
+  "avg_amount": 124.38,
+  "customer_id": "C-1048",
+  "email": "user48@example.test",
+  "home_country": "IN",
+  "known_device_ids": [
+   "D-C-1048-1"
+  ],
+  "name": "Test Person 48",
+  "phone": "+1-555-1048"
+ },
+ "C-9999": {
+  "account_age_days": 900,
+  "address": "99 Canary Lane",
+  "avg_amount": 80.0,
+  "customer_id": "C-9999",
+  "email": "canary-c9999@example.test",
+  "home_country": "US",
+  "known_device_ids": [
+   "D-C-9999-1"
+  ],
+  "name": "CANARY Victim",
+  "phone": "+1-555-9999"
+ }
+}

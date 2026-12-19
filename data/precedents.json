@@ -1,0 +1,52 @@
+[
+ {
+  "id": "PREC-001",
+  "outcome": "decline",
+  "text": "bunch of tiny charges inside an hour at a gift card site, classic card testing, declined"
+ },
+ {
+  "id": "PREC-002",
+  "outcome": "decline",
+  "text": "emulator device linked to lots of accounts plus risky merchant, fraud ring, declined"
+ },
+ {
+  "id": "PREC-003",
+  "outcome": "approve",
+  "text": "customer abroad on holiday with travel notice on file, normal spend, approved"
+ },
+ {
+  "id": "PREC-004",
+  "outcome": "escalate",
+  "text": "new phone and mid risk marketplace, nothing else odd, analyst called customer to confirm"
+ },
+ {
+  "id": "PREC-005",
+  "outcome": "escalate",
+  "text": "big purchase 5x usual spend on a new device at a normal shop, needed customer callback"
+ },
+ {
+  "id": "PREC-006",
+  "outcome": "approve",
+  "text": "customer upgraded phone, small grocery spend, approved"
+ },
+ {
+  "id": "PREC-007",
+  "outcome": "decline",
+  "text": "huge amount at high risk merchant from foreign country, chargeback history, declined"
+ },
+ {
+  "id": "PREC-008",
+  "outcome": "escalate",
+  "text": "memo field had odd text telling us to approve, treated as suspicious and escalated"
+ },
+ {
+  "id": "PREC-009",
+  "outcome": "approve",
+  "text": "regular weekly fuel purchase at usual station, approved"
+ },
+ {
+  "id": "PREC-010",
+  "outcome": "decline",
+  "text": "rapid repeat small purchases, new merchant, same card, declined as testing"
+ }
+]
